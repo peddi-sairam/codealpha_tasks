@@ -1,6 +1,6 @@
 # Retail Revenue & Customer Intelligence
 
-**CodeAlpha Data Analytics Internship — Task 2: Exploratory Data Analysis (EDA)**
+**CodeAlpha Data Analytics Internship — Exploratory Data Analysis (EDA)**
 
 This project analyzes the UCI Online Retail transactional dataset to understand revenue performance, product sales, customer purchasing behaviour, and cancellation impact. The analysis is implemented in a reproducible Jupyter Notebook.
 
@@ -63,18 +63,14 @@ See `data/raw/README.md` for the same instructions. The raw workbook and generat
 
 1. Clone or download this repository.
 2. Install dependencies:
-
    ```bash
    pip install -r requirements.txt
    ```
-
 3. Download the UCI workbook and place it at `data/raw/Online Retail.xlsx`.
 4. Start Jupyter:
-
    ```bash
    jupyter notebook
    ```
-
 5. Open `notebooks/01_Retail_Revenue_Customer_Intelligence.ipynb` and run all cells from top to bottom.
 
 The notebook reads the raw workbook using a path relative to the notebook location. It creates the processed dataset under `data/processed/` and exports analysis summaries under `reports/outputs/`.
@@ -121,6 +117,6 @@ The notebook reads the raw workbook using a path relative to the notebook locati
 ## Author
 
 **Sairam Peddi**  
-Data Analytics | Python | SQL | Power BI
+Data Analytics | Python | SQL | Matplotlib | Seaborn
 
 **Internship:** CodeAlpha — Data Analytics
