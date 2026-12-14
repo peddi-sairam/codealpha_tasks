@@ -2,7 +2,7 @@
 
 **Author:** Sairam Peddi
 
-This repository groups all three CodeAlpha Data Analytics tasks into ordinary folders. Each folder contains its project README and the available source code, notebooks, outputs, charts, reports and supporting material.
+This repository groups the three selected CodeAlpha Data Analytics tasks into project folders. Each folder contains its project README and available source code, notebooks, outputs, charts, reports, and supporting material.
 
 ## Repository structure
 
@@ -21,34 +21,35 @@ codealpha_tasks/
 │   ├── README.md
 │   ├── src/                     # cleaning, EDA, model evaluation, prediction
 │   ├── outputs/figures/         # charts and confusion matrix (SVG)
-│   ├── outputs/reports/         # metrics, summaries, model card
-│   └── powerbi/                 # summary tables, DAX, guide and preview
+│   └── outputs/reports/         # metrics, summaries, model card
 └── README.md
 ```
 
-## Task 1 — Exploratory Data Analysis
+## Selected internship tasks
+
+### Exploratory Data Analysis (EDA)
 **Project:** Retail Revenue & Customer Intelligence  
 **Folder:** `Task1_EDA/`  
 **Original project:** https://github.com/peddi-sairam/CodeAlpha_Retail_Revenue_Customer_Intelligence
 
-UCI Online Retail analysis covering data quality, revenue, products, countries, customer behavior, RFM segmentation, KPI summaries and hypothesis testing. The notebook, report, output CSVs, requirements and dataset retrieval instructions are included.
+UCI Online Retail analysis covering data quality, revenue, products, countries, customer behavior, RFM segmentation, KPI summaries, and hypothesis testing. The notebook, report, output CSVs, requirements, and dataset retrieval instructions are included.
 
-## Task 2 — Data Visualization
+### Data Visualization
 **Project:** Indian Retail Sales Visualization  
 **Folder:** `Task2_DataVisualization/`  
 **Original project:** https://github.com/peddi-sairam/CodeAlpha_DataVisualization
 
-Includes the analysis notebook, project README and requirements. Charts are available in the notebook outputs. The original supplied CSV is not duplicated in this portfolio because it is a large file; consult the linked source project for its dataset context. Dataset provenance caveats are documented in the project README.
+Includes the analysis notebook, Python visualizations, project README, and requirements. The original supplied CSV is not duplicated in this portfolio because it is a large file; consult the linked source project for its dataset context. Dataset provenance caveats are documented in the project README.
 
-## Task 3 — Sentiment Analysis
+### Sentiment Analysis
 **Project:** Flipkart Customer Review Sentiment Analysis  
 **Folder:** `Task3_Sentiment_Analysis/`  
 **Standalone project:** https://github.com/peddi-sairam/CodeAlpha_Sentiment_Analysis
 
-Includes the reproducible cleaning, EDA, modelling/evaluation and prediction scripts; analysis reports; SVG figures; compact Power BI summaries; DAX measures; dashboard build guide and preview.
+Includes reproducible Python cleaning, EDA, NLP modelling/evaluation and prediction scripts; analysis reports; charts; and model documentation.
 
 Key held-out results: **92.28% accuracy**, **92.83% weighted F1**, **88.86% macro F1** on **24,751** test records. Sentiment labels are rating-derived proxy labels (1–2 Negative, 3 Neutral, 4–5 Positive), not human-annotated emotion.
 
-## Data Availability
+## Data availability
 
 Datasets are referenced in the respective project documentation. Large datasets and generated files are excluded where appropriate to keep the repository lightweight. Each project includes instructions for accessing or regenerating the required data and outputs.
