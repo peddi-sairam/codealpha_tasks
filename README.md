@@ -3,34 +3,59 @@
 **Author:** Sairam Peddi  
 **Repository:** `codealpha_tasks`
 
-This repository is the unified submission index for the three CodeAlpha Data Analytics internship tasks. Each task has its own project repository; the links below preserve the independently maintained project deliverables.
+This is the unified portfolio repository intended to organize all three completed CodeAlpha Data Analytics internship tasks under one repository.
+
+## Folder structure
+
+```text
+codealpha_tasks/
+├── Task1_EDA/                 # Git submodule: full Task 1 repository
+├── Task2_DataVisualization/    # Git submodule: full Task 2 repository
+├── Task3_Sentiment_Analysis/   # Task 3 project folder
+├── README.md
+└── PORTFOLIO_STATUS.md
+```
+
+**Important:** Task 1 and Task 2 are currently linked as Git submodules to their existing repositories. To clone the project contents into the folders locally, use:
+
+```bash
+git clone --recurse-submodules https://github.com/peddi-sairam/codealpha_tasks.git
+```
+
+If already cloned:
+```bash
+git submodule update --init --recursive
+```
 
 ## Task 1 — Exploratory Data Analysis (EDA)
 **Project:** Retail Revenue & Customer Intelligence  
-**Repository:** https://github.com/peddi-sairam/CodeAlpha_Retail_Revenue_Customer_Intelligence
+**Folder:** `Task1_EDA/`  
+**Original repository:** https://github.com/peddi-sairam/CodeAlpha_Retail_Revenue_Customer_Intelligence
 
-Analyzes the UCI Online Retail transactional dataset (541,909 original records) covering revenue, products, countries, customer purchasing behaviour, RFM segmentation, data quality, and a monthly invoice-revenue hypothesis test.
+Analyzes the UCI Online Retail transactional dataset (541,909 original records) for revenue, product, country, customer behavior, RFM segmentation, data quality, and a monthly invoice-revenue hypothesis test.
 
 - Dataset source: [UCI Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail)
-- Reproducible Jupyter notebook, requirements, exported reports, KPI summaries, and project documentation are in the linked repository.
+- The linked repository contains its reproducible notebook, requirements, reports, KPI summaries, and instructions for obtaining the dataset.
 
 ## Task 2 — Data Visualization
 **Project:** Indian Retail Sales Dashboard  
-**Repository:** https://github.com/peddi-sairam/CodeAlpha_DataVisualization
+**Folder:** `Task2_DataVisualization/`  
+**Original repository:** https://github.com/peddi-sairam/CodeAlpha_DataVisualization
 
-Explores 100,000 rows and visualizes monthly sales, category and regional performance, profit, product rankings, and the discount–profit relationship.
+Explores 100,000 rows with charts for sales trends, category and regional performance, profit, product rankings, and discount–profit association.
 
-**Dataset limitation:** The repository's README notes that dataset provenance is not established and that several patterns may indicate generated or constructed data. Treat findings as illustrative and specific to the supplied dataset; do not represent it as independently verified real-world retail data.
+**Dataset limitation:** The project README notes that dataset provenance is not established and that patterns may indicate generated or constructed data. Interpret results as specific to the supplied dataset, not independently verified real-world retail facts.
 
 ## Task 3 — Sentiment Analysis
 **Project:** Flipkart Customer Review Sentiment Analysis  
-**Project files:** `Task3_Sentiment_Analysis/`
+**Folder:** `Task3_Sentiment_Analysis/`
 
-End-to-end workflow using 189,874 raw Flipkart review records, with cleaning, EDA, TF-IDF model comparison, held-out evaluation, prediction pipeline, reports, charts, and Power BI-ready data.
+The project package was prepared with cleaning, EDA, TF-IDF model comparison, held-out evaluation, prediction pipeline, reports, charts, and Power BI-ready data. The full package still needs all files transferred into this folder in GitHub; the folder presently contains its project overview and supporting starter files.
 
 ### Key results
+- Raw records: **189,874**
 - Cleaned records: **165,005**
-- Sentiment labels: **rating-derived proxies** (1–2 Negative, 3 Neutral, 4–5 Positive), not human-annotated labels.
+- Rating-derived sentiment proxy labels: 1–2 Negative, 3 Neutral, 4–5 Positive (not human-annotated)
 - Selected model: **TF-IDF + Logistic Regression**
 - Held-out test records: **24,751**
 - Test accuracy: **92.28%**
@@ -38,25 +63,14 @@ End-to-end workflow using 189,874 raw Flipkart review records, with cleaning, ED
 - Macro F1: **88.86%**
 
 ### Power BI status
-Power BI-ready data, DAX measures, a dashboard build guide, and a layout preview are included. A finished Power BI Desktop `.pbix` file is not included.
+Power BI-ready data, DAX measures, build instructions and preview were prepared. A finished Power BI Desktop `.pbix` file is not included.
 
-### Reproducibility and data note
-The raw source CSV is not redistributed here. Review the dataset's original source and terms before redistribution. See the Task 3 README, model card, and reports for methods, evaluation, and limitations.
+## Submission readiness
+- [x] Unified repository `codealpha_tasks` created and public
+- [x] Task 1 folder linked to existing project repository
+- [x] Task 2 folder linked to existing project repository
+- [ ] Task 3 complete package transferred into GitHub
+- [ ] Final cross-task source/code/data/README verification
+- [ ] Internship submission form (complete only after verification)
 
-## Submission checklist
-- [x] Task 1 repository linked
-- [x] Task 2 repository linked
-- [x] Task 3 project package organized in this repository
-- [ ] Final cross-task code/data/README verification
-- [ ] Power BI Desktop report assembly (only if required by the task rubric)
-- [ ] Internship submission form — complete only after final verification
-
-## Project links
-| Task | Project | Repository |
-|---|---|---|
-| 1 | EDA — Retail Revenue & Customer Intelligence | [Open repository](https://github.com/peddi-sairam/CodeAlpha_Retail_Revenue_Customer_Intelligence) |
-| 2 | Data Visualization — Indian Retail Sales | [Open repository](https://github.com/peddi-sairam/CodeAlpha_DataVisualization) |
-| 3 | Sentiment Analysis — Flipkart Reviews | [Open Task 3 folder](https://github.com/peddi-sairam/codealpha_tasks/tree/main/Task3_Sentiment_Analysis) |
-
----
-*Prepared as a unified index for the CodeAlpha Data Analytics internship submission. See each task repository for its complete source and deliverables.*
+Deadline noted from the internship submission context: **10 January 2027**.
