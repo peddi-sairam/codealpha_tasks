@@ -1,0 +1,6 @@
+[submodule "Task1_EDA"]
+	path = Task1_EDA
+	url = https://github.com/peddi-sairam/CodeAlpha_Retail_Revenue_Customer_Intelligence.git
+[submodule "Task2_DataVisualization"]
+	path = Task2_DataVisualization
+	url = https://github.com/peddi-sairam/CodeAlpha_DataVisualization.git
