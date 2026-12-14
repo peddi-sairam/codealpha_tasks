@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy>=1.10,<2.0
+openpyxl
+notebook
