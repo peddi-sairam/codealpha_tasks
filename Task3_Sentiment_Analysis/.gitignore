@@ -9,5 +9,5 @@ venv/
 Thumbs.db
 data/raw/
 data/processed/
-powerbi/data/flipkart_reviews_powerbi.csv
+models/*.joblib
 *.zip
