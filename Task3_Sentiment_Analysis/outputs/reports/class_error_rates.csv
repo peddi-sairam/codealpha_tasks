@@ -1,0 +1,4 @@
+actual_class,support,correct,misclassified,class_error_rate_pct
+Negative,3720,3700,20,0.54
+Neutral,2092,1794,298,14.24
+Positive,18939,17347,1592,8.41

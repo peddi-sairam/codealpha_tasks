@@ -1,0 +1,8 @@
+- The cleaned dataset contains 165,005 reviews across 811 distinct product-name values.
+- Average star rating is 4.07 out of 5; median rating is 5.
+- 76.5% of records are labeled Positive under the rating-derived rule (4–5 stars).
+- 15.0% are labeled Negative (1–2 stars).
+- 8.5% are labeled Neutral (3 stars).
+- Median product price among available values is ₹840.00.
+- The source data has no explicit product category column.
+- Sentiment classes are rating-derived proxy labels, not human-annotated emotion.

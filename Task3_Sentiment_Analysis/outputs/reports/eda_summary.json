@@ -1,0 +1,17 @@
+{
+  "total_reviews": 165005,
+  "average_rating": 4.065,
+  "median_rating": 5,
+  "positive_share_pct": 76.52,
+  "negative_share_pct": 15.03,
+  "neutral_share_pct": 8.45,
+  "unique_products": 811,
+  "reviews_with_price_pct": 100,
+  "avg_price_inr": 4603.5,
+  "median_price_inr": 840,
+  "avg_review_length_chars": 11.74,
+  "notes": [
+    "No review date or explicit category field in source dataset.",
+    "Sentiment is derived from star rating and is proxy ground truth."
+  ]
+}

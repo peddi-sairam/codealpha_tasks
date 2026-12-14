@@ -1,46 +1,59 @@
-# CodeAlpha Data Analytics Internship — Task Portfolio
+# CodeAlpha Data Analytics Internship — Project Portfolio
 
-**Author:** Sairam Peddi  
-**Repository:** `codealpha_tasks`
+**Author:** Sairam Peddi
 
-This repository contains the three CodeAlpha Data Analytics tasks organized as folders with files directly visible in GitHub (not Git submodules).
+This repository groups all three CodeAlpha Data Analytics tasks into ordinary folders. Each folder contains its project README and the available source code, notebooks, outputs, charts, reports and supporting material.
 
-## Folder structure
+## Repository structure
 
 ```text
 codealpha_tasks/
-├── Task1_EDA/                 # Retail Revenue & Customer Intelligence
-├── Task2_DataVisualization/    # Indian Retail Sales Visualization
-├── Task3_Sentiment_Analysis/  # Flipkart Review Sentiment Analysis
-├── README.md
-└── PORTFOLIO_STATUS.md
+├── Task1_EDA/
+│   ├── README.md
+│   ├── notebooks/
+│   ├── data/raw/README.md       # dataset source/instructions; raw data not redistributed
+│   └── reports/outputs/
+├── Task2_DataVisualization/
+│   ├── README.md
+│   ├── CodeAlpha_DataVisualization.ipynb
+│   └── requirements.txt
+├── Task3_Sentiment_Analysis/
+│   ├── README.md
+│   ├── src/                     # cleaning, EDA, model evaluation, prediction
+│   ├── outputs/figures/         # charts and confusion matrix (SVG)
+│   ├── outputs/reports/         # metrics, summaries, model card
+│   └── powerbi/                 # summary tables, DAX, guide and preview
+└── README.md
 ```
 
-## Task 1 — Exploratory Data Analysis (EDA)
+## Task 1 — Exploratory Data Analysis
 **Project:** Retail Revenue & Customer Intelligence  
 **Folder:** `Task1_EDA/`  
-**Original repository:** https://github.com/peddi-sairam/CodeAlpha_Retail_Revenue_Customer_Intelligence
+**Original project:** https://github.com/peddi-sairam/CodeAlpha_Retail_Revenue_Customer_Intelligence
 
-Analyzes the UCI Online Retail transactional dataset for revenue, product, country, customer behavior, RFM segmentation, data quality, and a monthly invoice-revenue hypothesis test. Included here are notebook, report, KPI summary CSVs and requirements. Dataset is not bundled; see `data/raw/README.md` for source instructions.
+UCI Online Retail analysis covering data quality, revenue, products, countries, customer behavior, RFM segmentation, KPI summaries and hypothesis testing. The notebook, report, output CSVs, requirements and dataset retrieval instructions are included.
 
 ## Task 2 — Data Visualization
-**Project:** Indian Retail Sales Dashboard  
+**Project:** Indian Retail Sales Visualization  
 **Folder:** `Task2_DataVisualization/`  
-**Original repository:** https://github.com/peddi-sairam/CodeAlpha_DataVisualization
+**Original project:** https://github.com/peddi-sairam/CodeAlpha_DataVisualization
 
-Includes its analysis notebook, README, and requirements. The original large CSV dataset (about 22 MB) is intentionally not copied into this portfolio; use the source repository and README for context. Dataset provenance caveat: patterns are specific to the provided dataset, not independently verified real-world retail facts.
+Includes the analysis notebook, project README and requirements. Charts are available in the notebook outputs. The original supplied CSV is not duplicated in this portfolio because it is a large file; consult the linked source project for its dataset context. Dataset provenance caveats are documented in the project README.
 
 ## Task 3 — Sentiment Analysis
 **Project:** Flipkart Customer Review Sentiment Analysis  
-**Folder:** `Task3_Sentiment_Analysis/`
+**Folder:** `Task3_Sentiment_Analysis/`  
+**Standalone project:** https://github.com/peddi-sairam/CodeAlpha_Sentiment_Analysis
 
-Task 3 files are still being incorporated and verified. Do not treat this portfolio as submission-ready until the folder contains the complete source package and all tasks are checked.
+Includes the reproducible cleaning, EDA, modelling/evaluation and prediction scripts; analysis reports; SVG figures; compact Power BI summaries; DAX measures; dashboard build guide and preview.
+
+Key held-out results: **92.28% accuracy**, **92.83% weighted F1**, **88.86% macro F1** on **24,751** test records. Sentiment labels are rating-derived proxy labels (1–2 Negative, 3 Neutral, 4–5 Positive), not human-annotated emotion.
+
+## Data and artifact notes
+- Raw source datasets are not included until redistribution rights are confirmed. Each project documents the source/dataset retrieval instructions.
+- Large generated row-level exports are excluded from the repository to avoid oversized Git files; they can be regenerated from the supplied scripts/workflows.
+- Project 3 includes compact Power BI summary tables, DAX, build instructions and a preview. A finished `.pbix` file is not included.
+- Run instructions and project-specific limitations are documented in each task's README.
 
 ## Submission readiness
-- [x] Unified public repository `codealpha_tasks`
-- [x] Task 1 and Task 2 source files are directly visible as ordinary folders
-- [ ] Task 3 full package transferred and verified
-- [ ] Cross-task verification against submission requirements
-- [ ] Internship submission form (complete only after verification)
-
-Deadline noted from the internship context: **10 January 2027**.
+The three task folders have been assembled in this repository. Before submitting, perform a final local run/verification of the scripts against the source datasets and check the internship form's exact file/link requirements.

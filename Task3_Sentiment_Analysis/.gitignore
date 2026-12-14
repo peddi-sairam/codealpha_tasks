@@ -1,5 +1,13 @@
 __pycache__/
 *.py[cod]
 .venv/
+venv/
 .env
+.vscode/
+.idea/
 .DS_Store
+Thumbs.db
+data/raw/
+data/processed/
+powerbi/data/flipkart_reviews_powerbi.csv
+*.zip

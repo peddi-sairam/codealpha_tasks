@@ -1,21 +1,20 @@
 # Portfolio Status
 
-Last updated: 2026-12-14
+Last updated: 14 December 2026
 
 ## Unified repository
 - Repository: https://github.com/peddi-sairam/codealpha_tasks
-- Public.
-- Task 1 and Task 2 files now are placed directly in their folders (ordinary tracked files, not submodules).
-- Task 3 folder still needs its full prepared package transferred and verified.
+- Public, with all three tasks organized as ordinary tracked folders (not submodules).
 
-## Task-level status
-- Task 1: Notebook, reports, output summaries, requirements, and dataset source instructions included.
-- Task 2: Notebook, README, requirements included. Large raw CSV omitted from this unified repo intentionally (22 MB).
-- Task 3: Prepared project package exists separately; the unified repo currently has starter files only.
+## Task status
+- Task 1 — EDA: Notebook, README, requirements, report, KPI/output CSVs and dataset retrieval instructions included.
+- Task 2 — Data Visualization: Notebook, README and requirements included; charts are visible in notebook outputs; original large CSV is not duplicated.
+- Task 3 — Sentiment Analysis: Python source scripts, README, requirements, project status, metrics/reports, SVG charts, Power BI summary tables, DAX, dashboard guide and preview included.
+- Standalone Project 3 repository: https://github.com/peddi-sairam/CodeAlpha_Sentiment_Analysis
 
-## Remaining before submission
-- [ ] Transfer Task 3 package to GitHub (respect dataset licensing; avoid uploading raw data unless redistribution is cleared).
-- [ ] Clone unified repo and verify each task folder and links.
-- [ ] Cross-check against submission form requirements.
-- [ ] Complete submission form only after all three tasks are verified.
-- [ ] PBIX assembly only if the internship rubric explicitly requires a finished PBIX; current status says prepared data/DAX/guide/preview, no finished PBIX.
+## Deliberate exclusions / remaining verification
+- Raw Flipkart dataset and other source datasets are not redistributed because their licensing/redistribution terms have not been confirmed.
+- Large generated row-level CSV exports are omitted from Git; regenerate them locally from the project scripts/workflow.
+- Project 3 model training script saves `models/final_sentiment_pipeline.joblib` locally after evaluation. The trained binary is not committed in this unified portfolio; run `python src/evaluate_model.py` to generate it before `python src/predict.py`.
+- Power BI supporting summaries, DAX, guide and preview are included; a finished `.pbix` is not.
+- Final local execution and internship form/rubric verification remain before submission.

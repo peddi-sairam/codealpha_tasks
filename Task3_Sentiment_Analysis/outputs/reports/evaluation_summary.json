@@ -1,0 +1,9 @@
+{
+  "test_rows": 24751,
+  "accuracy": 0.9228,
+  "weighted_f1": 0.9283,
+  "macro_f1": 0.8886,
+  "misclassified_rows": 1910,
+  "misclassification_pct": 7.72,
+  "label_note": "Labels are derived from star ratings and are proxy ground truth, not human-annotated text sentiment."
+}
