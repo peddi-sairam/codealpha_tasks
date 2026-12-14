@@ -57,7 +57,7 @@ python src/predict.py
 
 ## Visual reporting
 
-The project uses Python visualizations (Matplotlib/Seaborn) for sentiment distribution, exploratory patterns, and model evaluation, including a confusion matrix. The charts and compact reports are stored under `outputs/figures/` and `outputs/reports/`. No Power BI, Tableau, or other external dashboard tool is required for this project.
+All visual reporting is generated with Python libraries (Matplotlib/Seaborn), including sentiment distribution, exploratory patterns, and a confusion matrix. Charts and compact reports are stored under `outputs/figures/` and `outputs/reports/`.
 
 ## Responsible use and limitations
 
