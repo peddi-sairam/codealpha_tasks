@@ -49,11 +49,6 @@ Includes the reproducible cleaning, EDA, modelling/evaluation and prediction scr
 
 Key held-out results: **92.28% accuracy**, **92.83% weighted F1**, **88.86% macro F1** on **24,751** test records. Sentiment labels are rating-derived proxy labels (1–2 Negative, 3 Neutral, 4–5 Positive), not human-annotated emotion.
 
-## Data and artifact notes
-- Raw source datasets are not included until redistribution rights are confirmed. Each project documents the source/dataset retrieval instructions.
-- Large generated row-level exports are excluded from the repository to avoid oversized Git files; they can be regenerated from the supplied scripts/workflows.
-- Project 3 includes compact Power BI summary tables, DAX, build instructions and a preview. A finished `.pbix` file is not included.
-- Run instructions and project-specific limitations are documented in each task's README.
+## Data Availability
 
-## Submission readiness
-The three task folders have been assembled in this repository. Before submitting, perform a final local run/verification of the scripts against the source datasets and check the internship form's exact file/link requirements.
+Datasets are referenced in the respective project documentation. Large datasets and generated files are excluded where appropriate to keep the repository lightweight. Each project includes instructions for accessing or regenerating the required data and outputs.
