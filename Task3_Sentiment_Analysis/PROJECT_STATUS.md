@@ -1,10 +1,11 @@
 # Project 3 — Publication Status
 
 ## Analysis deliverables
-- Dataset cleaning, EDA, TF-IDF modelling and held-out evaluation are completed.
-- The best fitted pipeline is supplied at `models/final_sentiment_pipeline.joblib`.
-- Charts and compact metrics/report tables are included.
-- Power BI supporting material includes compact summary CSVs, DAX measures, build guide and preview.
+- Data cleaning and deduplication completed.
+- Exploratory data analysis and sentiment distribution analysis completed.
+- TF-IDF + Logistic Regression model trained and evaluated on a held-out test split.
+- Reproducible Python scripts for cleaning, analysis, evaluation, and prediction are included.
+- Charts, confusion matrix, compact metrics, and analysis reports are included under `outputs/`.
 
 ## Evaluation
 - Cleaned reviews: 165,005
@@ -15,8 +16,7 @@
 
 ## Files intentionally not committed
 - The original raw Flipkart CSV is excluded until redistribution rights are confirmed.
-- Large generated row-level cleaned/Power BI CSV exports are excluded to keep Git history manageable. Recreate them locally with the project scripts/workflow.
-- No Power BI Desktop `.pbix` file was generated; this repository contains the supporting data summaries, DAX, build guide and preview.
+- Large generated row-level cleaned data is excluded to keep Git history manageable. Recreate it locally with the project scripts.
 
 ## Important
 Sentiment classes are rating-derived proxy labels: 1–2 Negative, 3 Neutral, 4–5 Positive. They are not human-annotated sentiment.
