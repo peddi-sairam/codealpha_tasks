@@ -22,7 +22,7 @@ An end-to-end analysis of Indian Flipkart product reviews. This repository inclu
 ```text
 CodeAlpha_Sentiment_Analysis/
 ├── src/                         # cleaning, EDA, evaluation and prediction
-├── models/                      # fitted model pipeline
+├── models/                      # generated locally by model evaluation
 ├── outputs/
 │   ├── figures/                 # EDA charts and confusion matrix
 │   └── reports/                 # metrics, model card, EDA and prediction outputs
@@ -45,11 +45,11 @@ Python 3.10+ recommended.
    python src/evaluate_model.py
    ```
 
-The full cleaned dataset is intentionally excluded from Git because it is large and generated. It is reproducible from the raw source CSV using the scripts. Compact report tables are committed under `outputs/reports/`.
+The full cleaned dataset and generated model pipeline are intentionally excluded from Git; both are reproducible from the raw source CSV using the scripts. Compact report tables are committed under `outputs/reports/`.
 
 ## Prediction
 
-The fitted pipeline is `models/final_sentiment_pipeline.joblib`. Example:
+Running `python src/evaluate_model.py` trains the pipeline and writes `models/final_sentiment_pipeline.joblib` locally. Then you can run the prediction script:
 
 ```bash
 python src/predict.py
